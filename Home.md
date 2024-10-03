@@ -13,5 +13,6 @@ El  acceso a la base de datos para obtener informacion normalmente se hace a tra
 # Modelo de Base de Datos Relacional
  Desarrollado en 1970 por Codd, el cual ayuda a disminuir la redundancia de datos. En este modelo los datos son organizados en **tablas** , organizadas  su vez en filas y columnas, siendo las columnas donde va el tipo de dato y ls filas el valor de esos datos.
 
+En general una tabla representa una **entidad** del mundo real. Para identificar cada fila se asigna lo que denominamos **PRIMARY KEY**, la cual garantiza la unicidad de una fila.
 
 
