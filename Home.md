@@ -25,4 +25,4 @@ Puede haber relaciones de tipo
 * Uno a muchos
 * Muchos a muchos.
 
-La mas comun es la de Uno a Muchos, y cuando se da una de Muchos a Muchos e debe agregar una relacion intemedia para que se tenga una a muchos.
+La mas comun es la de Uno a Muchos, y cuando se da una de Muchos a Muchos e debe agregar una relacion intemedia para que se tenga una a muchos. Si se da una relacion Uno a Uno, quiere decir que los datos de ambas tablas pueden guardarse en una sola tabla.
