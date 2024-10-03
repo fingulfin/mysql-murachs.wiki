@@ -27,3 +27,6 @@ Puede haber relaciones de tipo
 
 La mas comun es la de Uno a Muchos, y cuando se da una de Muchos a Muchos e debe agregar una relacion intemedia para que se tenga una a muchos. Es decir cuando tenemos una relacion Muchos a Muchos, tenemos que descomponer dicha relacion con ayuda de una tabla intermedia en dos relciones de tipo Uno a Muchos.
  Si se da una relacion Uno a Uno, quiere decir que los datos de ambas tablas pueden guardarse en una sola tabla.
+
+# Definicion de Columnas.
+
