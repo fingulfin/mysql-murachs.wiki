@@ -6,5 +6,9 @@ Como lo muestra la isguiente imagen, mysql  funciona en un ambiente servidor,  e
 
 Este sistema cliente -servidor puede ser en una servidor local (LAN) y en un servidor global (Wide , WAN).
 
+![image](https://github.com/user-attachments/assets/08be000f-ac86-40bc-affb-5ae9dc8ceaff)
+
+El  acceso a la base de datos para obtener informacion normalmente se hace a traves de software o a traves de una consola por linea de comandos, en este caso lo haremos a traves de mysql workbench.
+
 
 
