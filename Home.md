@@ -11,8 +11,9 @@ Este sistema cliente -servidor puede ser en una servidor local (LAN) y en un ser
 El  acceso a la base de datos para obtener informacion normalmente se hace a traves de software o a traves de una consola por linea de comandos, en este caso lo haremos a traves de mysql workbench.
 
 # Modelo de Base de Datos Relacional
- Desarrollado en 1970 por Codd, el cual ayuda a disminuir la redundancia de datos. En este modelo los datos son organizados en **tablas** , organizadas  su vez en filas y columnas, siendo las columnas donde va el tipo de dato y ls filas el valor de esos datos.
+ Desarrollado en 1970 por Codd, el cual ayuda a disminuir la redundancia de datos. En este modelo los datos son organizados en **tablas** , organizadas  su vez en filas y columnas, siendo las columnas donde va el tipo de dato y ls filas el valor de esos datos. En algunas ocaciones una PRIMARY KEY puede consistir de una o mas columnas y se le denomina una PRIMARY KEY COMPUESTA.
+E
 
 En general una tabla representa una **entidad** del mundo real. Para identificar cada fila se asigna lo que denominamos **PRIMARY KEY**, la cual garantiza la unicidad de una fila.
-
+En algunas ocaciones puede suceder que una tabla puede contener una columna cuyo dato sea unico, ademas de la PRIMARY KEY, a estos datos se les denomina UNIQUE KEY.
 
