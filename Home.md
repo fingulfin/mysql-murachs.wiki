@@ -16,4 +16,9 @@ E
 
 En general una tabla representa una **entidad** del mundo real. Para identificar cada fila se asigna lo que denominamos **PRIMARY KEY**, la cual garantiza la unicidad de una fila.
 En algunas ocaciones puede suceder que una tabla puede contener una columna cuyo dato sea unico, ademas de la PRIMARY KEY, a estos datos se les denomina UNIQUE KEY.
+Los INDICES son necesarios para encontrar mas facilmente los valores de una fila en una tabla.
+
+# Relacion entre Tablas
+
+Una relacion entre tablas se da mediante una PRIMARY KEY en una tabla y una FOREGIN KEY dentro de la otra tabla a relacionar.
 
