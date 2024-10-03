@@ -21,4 +21,8 @@ Los INDICES son necesarios para encontrar mas facilmente los valores de una fila
 # Relacion entre Tablas
 
 Una relacion entre tablas se da mediante una PRIMARY KEY en una tabla y una FOREGIN KEY dentro de la otra tabla a relacionar.
+Puede haber relaciones de tipo
+* Uno a muchos
+* Muchos a muchos.
 
+La mas comun es la de Uno a Muchos, y cuando se da una de Muchos a Muchos e debe agregar una relacion intemedia para que se tenga una a muchos.
