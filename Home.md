@@ -10,5 +10,8 @@ Este sistema cliente -servidor puede ser en una servidor local (LAN) y en un ser
 
 El  acceso a la base de datos para obtener informacion normalmente se hace a traves de software o a traves de una consola por linea de comandos, en este caso lo haremos a traves de mysql workbench.
 
+# Modelo de Base de Datos Relacional
+ Desarrollado en 1970 por Codd, el cual ayuda a disminuir la redundancia de datos. En este modelo los datos son organizados en ** tablas ** , organizadas  su vez en filas y columnas, siendo las columnas donde va el tipo de dato y ls filas el valor de esos datos.
+
 
 
